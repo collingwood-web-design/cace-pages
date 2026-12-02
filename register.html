@@ -3,16 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Register - Collingwood ARTS (CACE)</title>
-  <meta name="description" content="Register your support for building an arts, culture and entertainment centre in Collingwood with the Collingwood Arts, Culture and Entertainment Group (CACE).">
+  <title>Register Your Support | Collingwood Arts Centre</title>
+  <meta name="description" content="Register your support for a new arts, culture and entertainment centre in Collingwood, Ontario, and stay informed about the project.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://collingwoodarts.com/register">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Register - Collingwood ARTS">
-  <meta property="og:description" content="Help make Collingwood's Arts, Culture and Entertainment Centre a reality.">
+  <meta property="og:site_name" content="Collingwood Arts, Culture &amp; Entertainment Group (CACE)">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="Register Your Support | Collingwood Arts Centre">
+  <meta property="og:description" content="Register your support for a new arts, culture and entertainment centre in Collingwood, Ontario, and stay informed about the project.">
   <meta property="og:url" content="https://collingwoodarts.com/register">
   <meta property="og:image" content="https://media.cwd-cdn.com/cace/hero-slide-1-v2.jpg">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Register Your Support | Collingwood Arts Centre">
+  <meta name="twitter:description" content="Register your support for a new arts, culture and entertainment centre in Collingwood, Ontario, and stay informed about the project.">
+  <meta name="twitter:image" content="https://media.cwd-cdn.com/cace/hero-slide-1-v2.jpg">
 
   <!-- Legacy .html bookmark redirect (http/https only) -->
   <script>
@@ -26,22 +35,90 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=site1">
+  <link rel="icon" type="image/svg+xml" href="https://media.cwd-cdn.com/cace/cace-logo.svg">
+  <link rel="stylesheet" href="styles.css?v=site2">
 
-  <!-- Structured Data -->
+  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://collingwoodarts.com/#organization",
-    "name": "Collingwood Arts, Culture & Entertainment Group (CACE)",
-    "url": "https://collingwoodarts.com/",
-    "logo": "https://media.cwd-cdn.com/cace/cace-logo.svg",
-    "sameAs": [
-      "https://www.facebook.com/Collingwood-Arts-Culture-Entertainment-Group-CACE-109612017271206/",
-      "https://www.instagram.com/cace.group/"
-    ]
-  }
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "Organization",
+                       "@id":  "https://collingwoodarts.com/#organization",
+                       "name":  "Collingwood Arts, Culture \u0026 Entertainment Group (CACE)",
+                       "alternateName":  [
+                                             "CACE",
+                                             "CACE Group",
+                                             "Collingwood Arts Centre"
+                                         ],
+                       "url":  "https://collingwoodarts.com/",
+                       "logo":  "https://media.cwd-cdn.com/cace/cace-logo.svg",
+                       "description":  "CACE is a grassroots group of citizens dedicated to building a world-class arts, culture and entertainment centre in Collingwood, Ontario.",
+                       "areaServed":  [
+                                          {
+                                              "@type":  "City",
+                                              "name":  "Collingwood, Ontario, Canada"
+                                          },
+                                          {
+                                              "@type":  "AdministrativeArea",
+                                              "name":  "South Georgian Bay, Ontario"
+                                          }
+                                      ],
+                       "knowsAbout":  [
+                                          "Arts and culture centres",
+                                          "Performing arts in Collingwood, Ontario",
+                                          "Arts, culture and entertainment in South Georgian Bay"
+                                      ],
+                       "sameAs":  [
+                                      "https://www.facebook.com/Collingwood-Arts-Culture-Entertainment-Group-CACE-109612017271206/",
+                                      "https://www.instagram.com/cace.group/"
+                                  ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://collingwoodarts.com/#website",
+                       "url":  "https://collingwoodarts.com/",
+                       "name":  "Collingwood Arts, Culture \u0026 Entertainment Group (CACE)",
+                       "publisher":  {
+                                         "@id":  "https://collingwoodarts.com/#organization"
+                                     },
+                       "inLanguage":  "en-CA"
+                   },
+                   {
+                       "@type":  "WebPage",
+                       "@id":  "https://collingwoodarts.com/register#webpage",
+                       "url":  "https://collingwoodarts.com/register",
+                       "name":  "Register Your Support | Collingwood Arts Centre",
+                       "description":  "Register your support for a new arts, culture and entertainment centre in Collingwood, Ontario, and stay informed about the project.",
+                       "isPartOf":  {
+                                        "@id":  "https://collingwoodarts.com/#website"
+                                    },
+                       "about":  {
+                                     "@id":  "https://collingwoodarts.com/#organization"
+                                 },
+                       "inLanguage":  "en-CA"
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "@id":  "https://collingwoodarts.com/register#breadcrumb",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Home",
+                                                   "item":  "https://collingwoodarts.com/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Register",
+                                                   "item":  "https://collingwoodarts.com/register"
+                                               }
+                                           ]
+                   }
+               ]
+}
   </script>
 </head>
 <body>
@@ -153,5 +230,14 @@
 
   <a href="#top" class="back-to-top" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 15 12 9 18 15"/></svg></a>
   <script src="main.js"></script>
+  <!-- CWD-MONITOR:START -->
+  <script
+    defer
+    src="https://media.cwd-cdn.com/monitor/agent/v1/agent.min.js"
+    data-cwd-site-id="a9123778-2f50-4106-85b8-a7c6c67d6ac0"
+    data-cwd-environment="production"
+    data-cwd-collector="https://cwd-site-monitor-collector.cwdmedia.workers.dev/v1/events">
+  </script>
+  <!-- CWD-MONITOR:END -->
 </body>
 </html>

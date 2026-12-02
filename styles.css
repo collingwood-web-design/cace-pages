@@ -16,8 +16,10 @@
   --color-logo-sky: #75bbe5;
   --color-logo-green: #78c392;
   --color-green-deep: #469463;
-  --color-highlight: #74bbe6;     /* highlight colour (buttons, accents, borders) */
+  --color-highlight: #74bbe6;     /* highlight colour (accents, borders) */
   --color-highlight-dark: #4fa3d6; /* hover state for highlight elements */
+  --color-btn: #4297cc;           /* slightly darkened button blue for better white-text contrast */
+  --color-btn-hover: #307eb0;     /* button hover state */
   --color-highlight-ink: #1f2a33;  /* dark text placed on highlight colour */
   --color-dark: #2c3138;          /* deeper tone of #414141 */
   --color-dark-surface: #363c44;
@@ -174,7 +176,7 @@ a:hover {
 }
 
 .nav-link--cta {
-  background-color: var(--color-highlight);
+  background-color: var(--color-btn);
   color: #ffffff;
   text-transform: uppercase;
   border-radius: 6px;
@@ -184,7 +186,7 @@ a:hover {
 
 .nav-link--cta:hover,
 .nav-link--cta.is-active {
-  background-color: var(--color-highlight-dark);
+  background-color: var(--color-btn-hover);
   color: #ffffff;
   border-bottom: none;
 }
@@ -389,14 +391,14 @@ a:hover {
   color: #ffffff;
 }
 
-/* Primary CTA = highlight colour (#74bbe6) with white uppercase text */
+/* Primary CTA = darkened highlight blue with white uppercase text */
 .btn--primary {
-  background-color: var(--color-highlight);
+  background-color: var(--color-btn);
   color: #ffffff;
 }
 
 .btn--primary:hover {
-  background-color: var(--color-highlight-dark);
+  background-color: var(--color-btn-hover);
   color: #ffffff;
   transform: translateY(-1px);
 }
@@ -1379,4 +1381,56 @@ a:hover {
 /* Contact page photo: keep the CACE logo in the bottom-right corner visible */
 .contact-band .split-band__media img {
   object-position: 100% center;
+}
+
+/* Branded 404 page */
+.error-page {
+  padding: clamp(4.5rem, 10vw, 7.5rem) 0;
+  background-color: var(--color-bg);
+  text-align: center;
+}
+
+.error-page__inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.error-page__code {
+  display: inline-block;
+  font-size: clamp(3.5rem, 9vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--color-highlight);
+  margin: 0 0 0.75rem;
+}
+
+.error-page__title {
+  margin-bottom: 1rem;
+}
+
+.error-page__lead {
+  color: var(--color-ink-muted);
+  font-size: 1.08rem;
+  line-height: 1.7;
+  margin: 0 auto 2rem;
+}
+
+.error-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.btn--outline {
+  background-color: transparent;
+  border: 2px solid var(--color-btn);
+  color: var(--color-btn);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-btn);
+  color: #ffffff;
+  transform: translateY(-1px);
 }

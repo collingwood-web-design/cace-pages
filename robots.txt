@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://collingwoodarts.com/sitemap.xml
