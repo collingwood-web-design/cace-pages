@@ -1388,6 +1388,20 @@ a:hover {
   object-position: 100% center;
 }
 
+@media (max-width: 960px) {
+  .contact-band .split-band__media {
+    min-height: 0;
+  }
+
+  .contact-band .split-band__media img {
+    position: static;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+}
+
 /* Branded 404 page */
 .error-page {
   padding: clamp(4.5rem, 10vw, 7.5rem) 0;
