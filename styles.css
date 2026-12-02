@@ -833,6 +833,11 @@ a:hover {
     text-align: center;
   }
 
+  .hero + .split-band {
+    padding-top: 2rem;
+    background-color: #ffffff;
+  }
+
   /* Bands stack: photo/panel first where the section starts with media, text below */
   .split-band {
     grid-template-columns: 1fr;
