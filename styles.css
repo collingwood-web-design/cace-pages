@@ -697,7 +697,7 @@ a:hover {
 }
 
 .footer-nav a {
-  font-size: 0.78rem;
+  font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -739,7 +739,7 @@ a:hover {
   justify-content: center;
   align-items: center;
   gap: 0.5rem 2.75rem;
-  font-size: 0.78rem;
+  font-size: 0.68rem;
   color: #9a9a9a;
 }
 
