@@ -1389,11 +1389,13 @@ a:hover {
 }
 
 @media (max-width: 960px) {
-  .contact-band .split-band__media {
+  .contact-band .split-band__media,
+  .register-band .split-band__media {
     min-height: 0;
   }
 
-  .contact-band .split-band__media img {
+  .contact-band .split-band__media img,
+  .register-band .split-band__media img {
     position: static;
     width: 100%;
     height: auto;
